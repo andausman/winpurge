@@ -1,0 +1,14 @@
+# Binary
+winpurge.exe
+*.exe
+
+# Go build artifacts
+/vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# WinPurge runtime files
+purge.log
